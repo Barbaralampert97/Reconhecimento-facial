@@ -1,0 +1,17 @@
+# Ambiente virtual
+.venv/
+
+# Caches Python
+__pycache__/
+*.pyc
+
+# Dados sensíveis/pesados
+banco_de_dados/
+.deepface/
+
+# Arquivos temporários e logs
+*.log
+
+# Arquivos do sistema
+.DS_Store
+Thumbs.db
